@@ -1,5 +1,5 @@
 # TRIP TREND 
-## Project focused on global-scale tourism.
+## Project focused on global-scale tourism :
 
 
 The project involved the implementation of a solution specifically tailored for travel agencies. The goal was to provide them with tools to analyze data, understand market trends, and improve their decision-making process. The project comprised several key steps:
