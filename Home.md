@@ -1,4 +1,4 @@
-# TRIP TREND
+# TRIP TREND : ## Project focused on global-scale tourism.
 
 
 
