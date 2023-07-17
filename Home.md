@@ -1,3 +1,7 @@
+# TRIP TREND
+
+
+
 The project involved the implementation of a solution specifically tailored for travel agencies. The goal was to provide them with tools to analyze data, understand market trends, and improve their decision-making process. The project comprised several key steps:
 
 Data Preparation: I utilized various data preparation techniques in Python to clean, transform, and structure the raw data. This ensured that the data was in a suitable format for further analysis.
